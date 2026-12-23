@@ -1,10 +1,10 @@
 # Audio Browser
 
-本機大量音檔的網頁瀏覽與管理工具，支援資料夾掃描、即時播放、循環、波形與頻譜、三星評分、描述、搜尋及鍵盤操作。評分與描述存於 SQLite；原始音檔維持原位。
+A local web application for large audio collections: recursive folder scanning, playback and looping, waveforms/spectrograms, three-star ratings, notes, search and keyboard navigation. Metadata is stored in SQLite; original audio files remain in place.
 
-## 開始使用
+## Quick start
 
-Node.js 18+ / npm 9+。建立專案根目錄的 `config.json`（支援 JSON5）：
+Requires Node.js 18+ and npm 9+. Create `config.json` in the repository root (JSON5 supported):
 
 ```json
 {
@@ -19,16 +19,10 @@ npm install
 npm run dev
 ```
 
-正式模式：
-```sh
-npm run build
-npm start
-```
+Production: `npm run build`, then `npm start`. Select a directory or audio file and use the browser's playback, rating, description and search controls.
 
-選擇資料夾及音檔，利用播放器、星級、描述、搜尋與篩選管理音樂。支援的鍵盤操作及音檔格式以畫面及應用程式為準。
+## Development
 
-## 開發
+Node.js/Fastify, React, TypeScript, Vite, SQLite and Web Audio API. Run `npm test`. Back up local metadata and configuration before clearing or updating data.
 
-Node.js/Fastify、React、TypeScript、Vite、SQLite、Web Audio API / wavesurfer.js。執行 `npm test`；請先備份本機資料庫及設定再進行清理或升級。
-
-[MIT License](LICENSE)。
+[MIT License](LICENSE).
